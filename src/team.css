@@ -70,3 +70,11 @@
 .portfolio-team .team-card:nth-child(even) .team-arrow { inset-inline-end: calc(42% + 4px); }
 .portfolio-team .team-identity .team-role { font-size: 13px; }
 }
+
+.portfolio-team .portfolio-team-location { color:var(--team-accent); font-size:.75rem; text-transform:uppercase; letter-spacing:.11em; margin:0 0 .7rem; }
+.portfolio-team .team-card,.portfolio-team .team-profile { transition:background-color .24s ease,border-color .24s ease; }
+.portfolio-team .team-profile { padding-inline:clamp(.6rem,1.5vw,1.3rem); }
+@media (hover:hover) and (pointer:fine) {
+  .portfolio-team .team-profile:hover { background:#263a2e; border-color:var(--team-accent); }
+}
+@media (prefers-reduced-motion:reduce) { .portfolio-team .team-card,.portfolio-team .team-profile { transition:none; } }

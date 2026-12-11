@@ -1,34 +1,44 @@
 export const team = {
   "name": "ResearchRepro",
   "title": "Meet the research review team.",
-  "intro": "Research methods, software and provenance for computational review.",
+  "intro": "The perspectives behind ResearchRepro’s work on making computational reviews easier to trace.",
+  "place": "Brussels, Belgium",
   "people": [
     {
-      "id": "miriam-voss",
-      "name": "Miriam Voss",
-      "role": "Research methods lead",
-      "bio": "Defines what reviewers need to assess a computational rerun and its limits.",
-      "image": "/team-portraits/miriam-voss.webp",
-      "width": 1122,
-      "height": 1402
+      "id": "annelies-verhaegen",
+      "name": "Annelies Verhaegen",
+      "role": "Research Methods Lead",
+      "bio": "Defines what reviewers need to know about a method and its assumptions before considering a computational rerun.",
+      "image": "/team-portraits/annelies-verhaegen.jpg",
+      "width": 508,
+      "height": 744
     },
     {
-      "id": "linus-okeke",
-      "name": "Linus Okeke",
-      "role": "Research software lead",
-      "bio": "Builds the workbench that keeps code, artifacts and environment requirements together.",
-      "image": "/team-portraits/linus-okeke.webp",
-      "width": 1122,
-      "height": 1402
+      "id": "nicolas-ilunga",
+      "name": "Nicolas Ilunga",
+      "role": "Research Software Lead",
+      "bio": "Designs how code, dependencies, and artifacts stay connected across a review.",
+      "image": "/team-portraits/nicolas-ilunga.jpg",
+      "width": 508,
+      "height": 744
     },
     {
-      "id": "alma-ortega",
-      "name": "Alma Ortega",
-      "role": "Provenance review lead",
-      "bio": "Shapes how reviewers connect methods statements and output differences to source material.",
-      "image": "/team-portraits/alma-ortega.webp",
-      "width": 1122,
-      "height": 1402
+      "id": "elise-dardenne",
+      "name": "Élise Dardenne",
+      "role": "Provenance Review Lead",
+      "bio": "Maps how an output difference can be traced to its inputs, run settings, and source notes.",
+      "image": "/team-portraits/elise-dardenne.jpg",
+      "width": 508,
+      "height": 744
+    },
+    {
+      "id": "nassim-el-amrani",
+      "name": "Nassim El Amrani",
+      "role": "Product Design Lead",
+      "bio": "Designs the reviewer’s view of what ran, what remains unresolved, and which artifacts support the record.",
+      "image": "/team-portraits/nassim-el-amrani.jpg",
+      "width": 508,
+      "height": 744
     }
   ]
 };
